@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Listen to Police Radio Online – Police Scanner Radio</title>
+
+  <meta name="description" content="Listen to police radio online with Police Scanner Radio. Use a free police scanner online experience on iOS and Android with quick access to live scanner streams." />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Keep canonical to your main site to avoid duplicate indexing issues -->
+  <link rel="canonical" href="https://police-scanner-radio.crd.co/" />
+
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: rgba(255, 255, 255, 0.06);
+      --panel2: rgba(255, 255, 255, 0.04);
+      --text: #e5e7eb;
+      --muted: #a1a1aa;
+      --line: rgba(255, 255, 255, 0.10);
+      --accent: #34d399;
+      --accent2: #22c55e;
+      --shadow: rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(900px 500px at 15% 10%, rgba(34, 197, 94, 0.18), transparent 60%),
+        radial-gradient(900px 500px at 90% 25%, rgba(52, 211, 153, 0.12), transparent 55%),
+        linear-gradient(180deg, #020617 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 46px 20px 60px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 16px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 26px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .badge b { color: var(--text); }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    h1 {
+      margin: 10px 0 14px;
+      font-size: 2.25rem;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 1.06rem;
+      margin: 0 0 26px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 18px;
+      margin-top: 26px;
+    }
+
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: linear-gradient(180deg, var(--panel), var(--panel2));
+      box-shadow: 0 18px 40px var(--shadow);
+      padding: 22px;
+    }
+
+    .panel h2 {
+      margin: 0 0 12px;
+      font-size: 1.35rem;
+    }
+
+    .panel p { margin: 10px 0; }
+
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 560px) {
+      .kpis { grid-template-columns: 1fr; }
+    }
+
+    .kpi {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .kpi .label {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 6px;
+    }
+
+    .kpi .value {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .cta {
+      display: grid;
+      gap: 12px;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      background: rgba(52, 211, 153, 0.10);
+      color: var(--text);
+      box-shadow: 0 10px 24px rgba(34, 197, 94, 0.12);
+    }
+
+    .btn:hover {
+      border-color: rgba(52, 211, 153, 0.6);
+      background: rgba(52, 211, 153, 0.14);
+      text-decoration: none;
+    }
+
+    .btn small {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .section {
+      margin-top: 18px;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      color: var(--text);
+    }
+
+    li { margin: 8px 0; }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+
+    <div class="topbar">
+      <div class="badge">🚓 <b>Police Scanner Radio</b> · Live streams</div>
+      <div class="badge">🔊 Listen to police radio online · iOS & Android</div>
+    </div>
+
+    <h1>Listen to Police Radio Online</h1>
+    <p class="lead">
+      Police Scanner Radio helps you <strong>listen to police radio online</strong> and
+      access public emergency streams from your phone. If you’re searching for a
+      <strong>free police scanner online</strong> experience with quick navigation and simple controls,
+      this page provides official links and a short overview.
+    </p>
+
+    <div class="grid">
+      <section class="panel">
+        <h2>Live police scanner online listening</h2>
+        <p>
+          The app is built for people who want to <strong>listen to live police scanner online</strong>
+          without complicated setup. Open the app, choose a feed, and start listening.
+        </p>
+        <p>
+          In many locations, users treat it as a <strong>police scanner online free</strong> option
+          for monitoring public safety activity and emergency broadcasts.
+        </p>
+
+        <div class="kpis">
+          <div class="kpi">
+            <div class="label">Use case</div>
+            <div class="value">Listen to police radio</div>
+          </div>
+          <div class="kpi">
+            <div class="label">Query match</div>
+            <div class="value">Free police scanner online</div>
+          </div>
+          <div class="kpi">
+            <div class="label">Intent</div>
+            <div class="value">Live scanner streams</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>What people search for</h2>
+          <ul>
+            <li><strong>live police scanner online listen</strong> (real-time listening)</li>
+            <li><strong>police scanner online free</strong> (access without extra steps)</li>
+            <li><strong>free police scanner online</strong> (quick entry point)</li>
+            <li><strong>listen to police radio</strong> (general intent)</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Notes</h2>
+          <p>
+            Stream availability can vary by region, feed status, and local regulations.
+            Police Scanner Radio links to publicly available radio sources where possible.
+          </p>
+        </div>
+      </section>
+
+      <aside class="panel">
+        <h2>Official links</h2>
+        <div class="cta">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.police.scanner.radio">
+            <div>
+              <div><strong>Google Play</strong></div>
+              <small>Police Scanner Radio for Android</small>
+            </div>
+            <div>→</div>
+          </a>
+
+          <a class="btn" href="https://apps.apple.com/us/app/police-scanner-radio-2025/id6444494652">
+            <div>
+              <div><strong>App Store</strong></div>
+              <small>Police Scanner Radio for iOS</small>
+            </div>
+            <div>→</div>
+          </a>
+
+          <a class="btn" href="https://police-scanner-radio.crd.co/">
+            <div>
+              <div><strong>Website</strong></div>
+              <small>police-scanner-radio.crd.co</small>
+            </div>
+            <div>→</div>
+          </a>
+        </div>
+
+        <div class="section">
+          <h2>Quick summary</h2>
+          <p>
+            Police Scanner Radio is a mobile app designed for listening to public radio
+            feeds. It supports <strong>live police scanner online</strong> listening and makes it easy
+            to <strong>listen to police radio online</strong> from your phone.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      Disclaimer: This page provides official links and general information.
+      Police Scanner Radio streams publicly available feeds; content and availability may vary.
+    </footer>
+
+  </main>
+</body>
+</html>
